@@ -1,0 +1,7 @@
+@FirstWebApi_HostAddress = http://localhost:5136
+
+### Все товары (ожидаем 200 OK)
+GET {{host}}/api/products
+
+### Товар по id (ожидаем 200 OK)
+GET {{host}}/api/products/1
